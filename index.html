@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacologia Básica - Resumo e Simulado</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="main-title">
+                    <i class="fas fa-pills"></i>
+                    Farmacologia Básica
+                </h1>
+                <p class="subtitle">Resumo dos Pontos Importantes e Simulado Interativo</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <button class="nav-btn active" data-section="resumo">
+                <i class="fas fa-book"></i>
+                Resumo
+            </button>
+            <button class="nav-btn" data-section="simulado">
+                <i class="fas fa-question-circle"></i>
+                Simulado
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Resumo Section -->
+            <section id="resumo" class="content-section active">
+                <div class="section-header">
+                    <h2><i class="fas fa-book-open"></i> Resumo dos Pontos Importantes</h2>
+                    <p>Conteúdo essencial das aulas de farmacologia básica</p>
+                </div>
+
+                <div class="resumo-content">
+                    <!-- Dose e Dosagem -->
+                    <div class="topic-card">
+                        <h3><i class="fas fa-calculator"></i> Dose e Dosagem</h3>
+                        <div class="topic-content">
+                            <div class="concept-box">
+                                <h4>Conceitos Fundamentais</h4>
+                                <p><strong>Dose:</strong> Quantidade de medicamento necessária para promover uma resposta terapêutica.</p>
+                                <p><strong>Dosagem:</strong> Inclui a dose, a frequência de administração e a duração do tratamento.</p>
+                            </div>
+                            
+                            <div class="concept-box">
+                                <h4>Conversões de Unidades</h4>
+                                <div class="conversion-grid">
+                                    <div class="conversion-item">
+                                        <strong>Massa:</strong>
+                                        <ul>
+                                            <li>1 Kg = 1000 g</li>
+                                            <li>1 g = 1000 mg</li>
+                                            <li>1 mg = 1000 µg</li>
+                                        </ul>
+                                    </div>
+                                    <div class="conversion-item">
+                                        <strong>Volume:</strong>
+                                        <ul>
+                                            <li>1 Litro = 1000 mL</li>
+                                            <li>1 mL = 1000 µL</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="concept-box">
+                                <h4>Cálculo de Concentração</h4>
+                                <p>A concentração de medicamentos pode ser expressa em porcentagem:</p>
+                                <ul>
+                                    <li>2% = 20 mg/mL</li>
+                                    <li>5% = 50 mg/mL</li>
+                                    <li>10% = 100 mg/mL</li>
+                                </ul>
+                                <div class="alert-box">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <strong>Importante:</strong> A precisão nos cálculos é crucial para evitar subdosagem ou superdosagem.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Farmacodinâmica e Farmacocinética -->
+                    <div class="topic-card">
+                        <h3><i class="fas fa-dna"></i> Farmacodinâmica e Farmacocinética</h3>
+                        <div class="topic-content">
+                            <div class="concept-box">
+                                <h4>Farmacodinâmica</h4>
+                                <p>Estudo dos mecanismos de ação dos fármacos sobre as funções bioquímicas e fisiológicas de um organismo vivo (relação dose/resposta).</p>
+                                
+                                <h5>Alvos para Ação dos Medicamentos:</h5>
+                                <div class="targets-grid">
+                                    <div class="target-item">
+                                        <strong>Enzimas</strong>
+                                        <p>Inibição (ex: AAS inibindo ciclo-oxigenase) ou fornecimento de falso substrato</p>
+                                    </div>
+                                    <div class="target-item">
+                                        <strong>Moléculas Transportadoras</strong>
+                                        <p>Interferência em proteínas transportadoras (ex: Omeprazol inibindo bomba de prótons)</p>
+                                    </div>
+                                    <div class="target-item">
+                                        <strong>Canais Iônicos</strong>
+                                        <p>Inibição ou modulação da abertura (ex: Lidocaína inibindo canais de Ca2+)</p>
+                                    </div>
+                                    <div class="target-item">
+                                        <strong>Receptores Celulares</strong>
+                                        <p>Transmitem mensagens via direta ou indireta</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="concept-box">
+                                <h4>Farmacocinética</h4>
+                                <p>Estudo do movimento de um medicamento no organismo: <strong>absorção, distribuição, biotransformação e excreção</strong>.</p>
+                                
+                                <h5>Vias de Administração:</h5>
+                                <div class="routes-grid">
+                                    <div class="route-item">
+                                        <strong>Intravenosa (IV)</strong>
+                                        <p>Rápida, grandes volumes, substâncias irritantes diluídas</p>
+                                    </div>
+                                    <div class="route-item">
+                                        <strong>Intramuscular (IM)</strong>
+                                        <p>Absorção relativamente rápida, boa para volumes moderados</p>
+                                    </div>
+                                    <div class="route-item">
+                                        <strong>Subcutânea (SC)</strong>
+                                        <p>Boa para absorção lenta e contínua</p>
+                                    </div>
+                                    <div class="route-item">
+                                        <strong>Oral</strong>
+                                        <p>Intestino delgado é o principal sítio de absorção</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sistema Nervoso Autônomo -->
+                    <div class="topic-card">
+                        <h3><i class="fas fa-brain"></i> Sistema Nervoso Autônomo</h3>
+                        <div class="topic-content">
+                            <div class="concept-box">
+                                <h4>Organização do SNA</h4>
+                                <div class="sna-grid">
+                                    <div class="sna-item simpático">
+                                        <h5>Simpático (Adrenérgico)</h5>
+                                        <ul>
+                                            <li>Trato de saída toracolombar</li>
+                                            <li>Neurotransmissor pós-ganglionar: Norepinefrina (NE)</li>
+                                            <li>Razão pré/pós-ganglionar: 1:20</li>
+                                        </ul>
+                                    </div>
+                                    <div class="sna-item parassimpático">
+                                        <h5>Parassimpático (Colinérgico)</h5>
+                                        <ul>
+                                            <li>Saída: mesencéfalo, bulbo e sacro</li>
+                                            <li>Neurotransmissor pós-ganglionar: Acetilcolina (Ach)</li>
+                                            <li>Razão pré/pós-ganglionar: 1:1</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="concept-box">
+                                <h4>Receptores</h4>
+                                <div class="receptors-grid">
+                                    <div class="receptor-group">
+                                        <h5>Adrenérgicos</h5>
+                                        <ul>
+                                            <li><strong>α1:</strong> Pós-sinápticos, músculo liso vascular</li>
+                                            <li><strong>α2:</strong> Pré-sinápticos, autorregulação</li>
+                                            <li><strong>β1:</strong> Coração, rins, adipócitos</li>
+                                            <li><strong>β2:</strong> Brônquios, TGI, útero</li>
+                                        </ul>
+                                    </div>
+                                    <div class="receptor-group">
+                                        <h5>Colinérgicos</h5>
+                                        <ul>
+                                            <li><strong>Nicotínicos:</strong> Gânglios, músculo esquelético</li>
+                                            <li><strong>Muscarínicos:</strong> Órgãos viscerais</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Autacoides -->
+                    <div class="topic-card">
+                        <h3><i class="fas fa-flask"></i> Autacoides e Agentes de Ação Tecidual</h3>
+                        <div class="topic-content">
+                            <div class="concept-box">
+                                <h4>Principais Autacoides</h4>
+                                <div class="autacoides-grid">
+                                    <div class="autacoide-item">
+                                        <h5>Histamina</h5>
+                                        <p>Receptores H1 (processos alérgicos), H2 (secreção gástrica)</p>
+                                    </div>
+                                    <div class="autacoide-item">
+                                        <h5>Serotonina</h5>
+                                        <p>Regula comportamento, sono, apetite, motilidade TGI</p>
+                                    </div>
+                                    <div class="autacoide-item">
+                                        <h5>Prostaglandinas</h5>
+                                        <p>Importantes na reprodução, inflamação, função renal</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="concept-box">
+                                <h4>Anti-inflamatórios</h4>
+                                <div class="anti-inflam-grid">
+                                    <div class="anti-inflam-item">
+                                        <h5>AINE (Não Esteroidais)</h5>
+                                        <p>Inibem COX e lipo-oxigenases. Exemplos: AAS, Ibuprofeno, Carprofeno</p>
+                                    </div>
+                                    <div class="anti-inflam-item">
+                                        <h5>Corticosteroides</h5>
+                                        <p>Ações anti-inflamatórias e imunossupressoras. Exemplos: Dexametasona, Prednisolona</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Introdução à Farmacologia -->
+                    <div class="topic-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Introdução à Farmacologia</h3>
+                        <div class="topic-content">
+                            <div class="concept-box">
+                                <h4>Conceitos Fundamentais</h4>
+                                <div class="concepts-grid">
+                                    <div class="concept-item">
+                                        <strong>Farmacologia:</strong> Ciência que estuda a ação das substâncias químicas em um organismo vivo
+                                    </div>
+                                    <div class="concept-item">
+                                        <strong>Droga:</strong> Qualquer substância química que pode agir sobre um organismo vivo
+                                    </div>
+                                    <div class="concept-item">
+                                        <strong>Medicamento:</strong> Substância química empregada para obter efeitos benéficos
+                                    </div>
+                                    <div class="concept-item">
+                                        <strong>Fármaco:</strong> Sinônimo de droga ou medicamento, com estrutura química definida
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="concept-box">
+                                <h4>Posologia</h4>
+                                <p>Estudo das dosagens. Abreviações latinas importantes:</p>
+                                <div class="posology-grid">
+                                    <div class="posology-item">s.i.d. - Uma vez ao dia</div>
+                                    <div class="posology-item">b.i.d. - Duas vezes ao dia</div>
+                                    <div class="posology-item">t.i.d. - Três vezes ao dia</div>
+                                    <div class="posology-item">q.i.d. - Quatro vezes ao dia</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Simulado Section -->
+            <section id="simulado" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-clipboard-check"></i> Simulado de Farmacologia</h2>
+                    <p>Teste seus conhecimentos com questões baseadas no conteúdo estudado</p>
+                </div>
+
+                <div class="quiz-container">
+                    <!-- Quiz Controls -->
+                    <div class="quiz-controls">
+                        <div class="quiz-info">
+                            <span class="question-counter">Questão <span id="current-question">1</span> de <span id="total-questions">60</span></span>
+                            <span class="score">Pontuação: <span id="score">0</span></span>
+                        </div>
+                        <div class="quiz-actions">
+                            <button id="start-quiz" class="btn btn-primary">
+                                <i class="fas fa-play"></i>
+                                Iniciar Simulado
+                            </button>
+                            <button id="restart-quiz" class="btn btn-secondary" style="display: none;">
+                                <i class="fas fa-redo"></i>
+                                Reiniciar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Content -->
+                    <div id="quiz-content" class="quiz-content" style="display: none;">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+
+                        <div class="question-card">
+                            <div class="question-topic" id="question-topic"></div>
+                            <div class="question-text" id="question-text"></div>
+                            <div class="options-container" id="options-container"></div>
+                            
+                            <div class="question-actions">
+                                <button id="prev-question" class="btn btn-outline" disabled>
+                                    <i class="fas fa-chevron-left"></i>
+                                    Anterior
+                                </button>
+                                <button id="next-question" class="btn btn-primary" disabled>
+                                    Próxima
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                                <button id="finish-quiz" class="btn btn-success" style="display: none;">
+                                    <i class="fas fa-check"></i>
+                                    Finalizar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Results -->
+                    <div id="quiz-results" class="quiz-results" style="display: none;">
+                        <div class="results-card">
+                            <div class="results-header">
+                                <i class="fas fa-trophy"></i>
+                                <h3>Resultado do Simulado</h3>
+                            </div>
+                            <div class="results-content">
+                                <div class="score-display">
+                                    <div class="final-score" id="final-score">0</div>
+                                    <div class="score-label">pontos</div>
+                                </div>
+                                <div class="results-stats">
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="correct-answers">0</span>
+                                        <span class="stat-label">Corretas</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="wrong-answers">0</span>
+                                        <span class="stat-label">Incorretas</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="percentage">0%</span>
+                                        <span class="stat-label">Aproveitamento</span>
+                                    </div>
+                                </div>
+                                <div class="performance-message" id="performance-message"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Farmacologia Básica - Material de Estudo</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1010 @@
+[
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Qual a diferença entre Dose e Dosagem em farmacologia?",
+    "options": [
+      "Dose é a frequência de administração e Dosagem é a quantidade de medicamento.",
+      "Dose é a quantidade de medicamento e Dosagem inclui a dose, frequência e duração do tratamento.",
+      "Dose é a duração do tratamento e Dosagem é a quantidade de medicamento.",
+      "Não há diferença, são sinônimos."
+    ],
+    "correct_answer": "Dose é a quantidade de medicamento e Dosagem inclui a dose, frequência e duração do tratamento.",
+    "justification": "Dose refere-se especificamente à quantidade de medicamento necessária para promover uma resposta terapêutica, enquanto Dosagem é um conceito mais amplo que inclui a dose, a frequência de administração e a duração total do tratamento."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Quantos miligramas (mg) equivalem a 1 grama (g)?",
+    "options": [
+      "10 mg",
+      "100 mg",
+      "1000 mg",
+      "0.001 mg"
+    ],
+    "correct_answer": "1000 mg",
+    "justification": "Na conversão de unidades de massa, 1 grama equivale a 1000 miligramas. Esta conversão é fundamental para cálculos precisos de dosagem em farmacologia."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 5% contém quantos mg/mL?",
+    "options": [
+      "5 mg/mL",
+      "50 mg/mL",
+      "500 mg/mL",
+      "0.5 mg/mL"
+    ],
+    "correct_answer": "50 mg/mL",
+    "justification": "Uma solução a 5% significa 5 gramas de soluto em 100 mL de solução. Convertendo: 5g = 5000mg em 100mL, portanto 50mg/mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Por que a precisão nos cálculos de dose é crucial?",
+    "options": [
+      "Para reduzir custos do tratamento",
+      "Para evitar subdosagem ou superdosagem",
+      "Para facilitar a administração",
+      "Para melhorar o sabor do medicamento"
+    ],
+    "correct_answer": "Para evitar subdosagem ou superdosagem",
+    "justification": "A precisão nos cálculos é crucial para garantir eficácia terapêutica (evitar subdosagem) e segurança do paciente (evitar superdosagem e toxicidade)."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Quantos microlitros (µL) equivalem a 1 mililitro (mL)?",
+    "options": [
+      "10 µL",
+      "100 µL",
+      "1000 µL",
+      "10000 µL"
+    ],
+    "correct_answer": "1000 µL",
+    "justification": "Na conversão de unidades de volume, 1 mililitro equivale a 1000 microlitros, seguindo o sistema métrico decimal."
+  },
+  {
+    "topic": "Farmacodinâmica",
+    "question": "O que estuda a Farmacodinâmica?",
+    "options": [
+      "O movimento do medicamento no organismo",
+      "Os mecanismos de ação dos fármacos e seus efeitos",
+      "A biotransformação dos medicamentos",
+      "A excreção dos medicamentos"
+    ],
+    "correct_answer": "Os mecanismos de ação dos fármacos e seus efeitos",
+    "justification": "Farmacodinâmica estuda os mecanismos de ação dos fármacos sobre as funções bioquímicas e fisiológicas do organismo, incluindo a relação dose-resposta."
+  },
+  {
+    "topic": "Farmacodinâmica",
+    "question": "Qual é um exemplo de fármaco que atua inibindo enzimas?",
+    "options": [
+      "Lidocaína",
+      "AAS (Aspirina)",
+      "Omeprazol",
+      "Acetilcolina"
+    ],
+    "correct_answer": "AAS (Aspirina)",
+    "justification": "O AAS (Aspirina) atua inibindo a enzima ciclo-oxigenase, bloqueando a síntese de prostaglandinas e exercendo efeito anti-inflamatório e analgésico."
+  },
+  {
+    "topic": "Farmacodinâmica",
+    "question": "O Omeprazol atua principalmente em qual alvo farmacológico?",
+    "options": [
+      "Enzimas",
+      "Moléculas transportadoras",
+      "Canais iônicos",
+      "Receptores celulares"
+    ],
+    "correct_answer": "Moléculas transportadoras",
+    "justification": "O Omeprazol inibe a bomba de prótons (H+/K+-ATPase), que é uma proteína transportadora responsável pela secreção ácida gástrica."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Quais são as quatro etapas da farmacocinética?",
+    "options": [
+      "Absorção, distribuição, metabolismo e eliminação",
+      "Absorção, distribuição, biotransformação e excreção",
+      "Ingestão, circulação, metabolismo e eliminação",
+      "Administração, circulação, transformação e eliminação"
+    ],
+    "correct_answer": "Absorção, distribuição, biotransformação e excreção",
+    "justification": "As quatro etapas clássicas da farmacocinética são: absorção (entrada no organismo), distribuição (chegada aos tecidos), biotransformação (metabolismo) e excreção (eliminação)."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual via de administração oferece absorção mais rápida?",
+    "options": [
+      "Oral",
+      "Subcutânea",
+      "Intramuscular",
+      "Intravenosa"
+    ],
+    "correct_answer": "Intravenosa",
+    "justification": "A via intravenosa oferece absorção imediata pois o fármaco é administrado diretamente na corrente sanguínea, não necessitando passar por barreiras de absorção."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual é o principal sítio de absorção para medicamentos administrados por via oral?",
+    "options": [
+      "Estômago",
+      "Intestino delgado",
+      "Intestino grosso",
+      "Esôfago"
+    ],
+    "correct_answer": "Intestino delgado",
+    "justification": "O intestino delgado é o principal sítio de absorção devido à sua grande superfície de contato proporcionada pelas vilosidades intestinais."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Qual neurotransmissor é liberado nas terminações pós-ganglionares simpáticas?",
+    "options": [
+      "Acetilcolina",
+      "Norepinefrina",
+      "Dopamina",
+      "Serotonina"
+    ],
+    "correct_answer": "Norepinefrina",
+    "justification": "O sistema simpático libera norepinefrina (noradrenalina) nas terminações pós-ganglionares, caracterizando-o como sistema adrenérgico."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Qual a razão pré/pós-ganglionar no sistema simpático?",
+    "options": [
+      "1:1",
+      "1:5",
+      "1:20",
+      "1:50"
+    ],
+    "correct_answer": "1:20",
+    "justification": "No sistema simpático, cada neurônio pré-ganglionar faz sinapse com aproximadamente 20 neurônios pós-ganglionares, permitindo resposta ampla e difusa."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores β2-adrenérgicos estão localizados principalmente em:",
+    "options": [
+      "Coração",
+      "Brônquios e útero",
+      "Rins",
+      "Músculos esqueléticos"
+    ],
+    "correct_answer": "Brônquios e útero",
+    "justification": "Os receptores β2-adrenérgicos estão localizados principalmente nos brônquios (broncodilatação), útero (relaxamento) e trato gastrointestinal."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Qual sistema nervoso tem saída cranio-sacral?",
+    "options": [
+      "Simpático",
+      "Parassimpático",
+      "Somático",
+      "Entérico"
+    ],
+    "correct_answer": "Parassimpático",
+    "justification": "O sistema parassimpático tem origem no mesencéfalo, bulbo (cranial) e região sacral da medula espinhal, caracterizando a saída cranio-sacral."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores muscarínicos são encontrados em:",
+    "options": [
+      "Gânglios autonômicos",
+      "Músculos esqueléticos",
+      "Órgãos viscerais",
+      "Sistema nervoso central"
+    ],
+    "correct_answer": "Órgãos viscerais",
+    "justification": "Os receptores muscarínicos são encontrados nos órgãos viscerais inervados pelo sistema parassimpático, mediando suas ações."
+  },
+  {
+    "topic": "Autacoides",
+    "question": "Os receptores H1 da histamina estão relacionados principalmente a:",
+    "options": [
+      "Secreção gástrica",
+      "Processos alérgicos",
+      "Regulação do sono",
+      "Contração cardíaca"
+    ],
+    "correct_answer": "Processos alérgicos",
+    "justification": "Os receptores H1 da histamina mediam principalmente reações alérgicas, incluindo vasodilatação, aumento da permeabilidade vascular e broncoconstrição."
+  },
+  {
+    "topic": "Autacoides",
+    "question": "A serotonina regula qual das seguintes funções?",
+    "options": [
+      "Apenas o comportamento",
+      "Apenas o sono",
+      "Comportamento, sono, apetite e motilidade gastrointestinal",
+      "Apenas a motilidade gastrointestinal"
+    ],
+    "correct_answer": "Comportamento, sono, apetite e motilidade gastrointestinal",
+    "justification": "A serotonina é um neurotransmissor multifuncional que regula comportamento, ciclo do sono, apetite e motilidade do trato gastrointestinal."
+  },
+  {
+    "topic": "Anti-inflamatórios",
+    "question": "Os AINEs (Anti-inflamatórios Não Esteroidais) atuam inibindo:",
+    "options": [
+      "Receptores de histamina",
+      "COX e lipo-oxigenases",
+      "Canais de cálcio",
+      "Receptores de serotonina"
+    ],
+    "correct_answer": "COX e lipo-oxigenases",
+    "justification": "Os AINEs inibem as enzimas ciclo-oxigenase (COX) e lipo-oxigenases, bloqueando a síntese de mediadores inflamatórios como prostaglandinas e leucotrienos."
+  },
+  {
+    "topic": "Anti-inflamatórios",
+    "question": "Qual é um exemplo de corticosteroide usado como anti-inflamatório?",
+    "options": [
+      "Ibuprofeno",
+      "Dexametasona",
+      "Carprofeno",
+      "AAS"
+    ],
+    "correct_answer": "Dexametasona",
+    "justification": "A Dexametasona é um corticosteroide sintético com potentes ações anti-inflamatórias e imunossupressoras, usado em diversas condições inflamatórias."
+  },
+  {
+    "topic": "Autacoides",
+    "question": "As prostaglandinas são importantes em quais processos?",
+    "options": [
+      "Apenas reprodução",
+      "Apenas inflamação",
+      "Reprodução, inflamação e função renal",
+      "Apenas função renal"
+    ],
+    "correct_answer": "Reprodução, inflamação e função renal",
+    "justification": "As prostaglandinas são mediadores lipídicos importantes na reprodução (trabalho de parto), inflamação (vasodilatação, dor) e função renal (regulação do fluxo sanguíneo)."
+  },
+  {
+    "topic": "Introdução à Farmacologia",
+    "question": "O que é Farmacologia?",
+    "options": [
+      "Ciência que estuda apenas medicamentos sintéticos",
+      "Ciência que estuda a ação das substâncias químicas em organismos vivos",
+      "Ciência que estuda apenas plantas medicinais",
+      "Ciência que estuda apenas a toxicidade de substâncias"
+    ],
+    "correct_answer": "Ciência que estuda a ação das substâncias químicas em organismos vivos",
+    "justification": "Farmacologia é a ciência que estuda a ação das substâncias químicas (naturais ou sintéticas) sobre organismos vivos, incluindo mecanismos de ação, efeitos terapêuticos e tóxicos."
+  },
+  {
+    "topic": "Introdução à Farmacologia",
+    "question": "Qual a diferença entre droga e medicamento?",
+    "options": [
+      "Não há diferença, são sinônimos",
+      "Droga é qualquer substância química ativa, medicamento é substância usada para fins benéficos",
+      "Droga é sempre ilegal, medicamento é sempre legal",
+      "Droga é natural, medicamento é sintético"
+    ],
+    "correct_answer": "Droga é qualquer substância química ativa, medicamento é substância usada para fins benéficos",
+    "justification": "Droga é qualquer substância química que pode agir sobre um organismo vivo, enquanto medicamento é uma substância química empregada especificamente para obter efeitos benéficos terapêuticos."
+  },
+  {
+    "topic": "Posologia",
+    "question": "O que significa a abreviação 'b.i.d.' em prescrições?",
+    "options": [
+      "Uma vez ao dia",
+      "Duas vezes ao dia",
+      "Três vezes ao dia",
+      "Quatro vezes ao dia"
+    ],
+    "correct_answer": "Duas vezes ao dia",
+    "justification": "A abreviação latina 'b.i.d.' (bis in die) significa 'duas vezes ao dia', indicando que o medicamento deve ser administrado a cada 12 horas."
+  },
+  {
+    "topic": "Posologia",
+    "question": "O que significa 'q.i.d.' em posologia?",
+    "options": [
+      "Uma vez ao dia",
+      "Duas vezes ao dia",
+      "Três vezes ao dia",
+      "Quatro vezes ao dia"
+    ],
+    "correct_answer": "Quatro vezes ao dia",
+    "justification": "A abreviação latina 'q.i.d.' (quater in die) significa 'quatro vezes ao dia', indicando administração a cada 6 horas."
+  },
+  {
+    "topic": "Introdução à Farmacologia",
+    "question": "O que é um fármaco?",
+    "options": [
+      "Apenas substâncias naturais",
+      "Apenas substâncias sintéticas",
+      "Sinônimo de droga ou medicamento com estrutura química definida",
+      "Apenas substâncias tóxicas"
+    ],
+    "correct_answer": "Sinônimo de droga ou medicamento com estrutura química definida",
+    "justification": "Fármaco é sinônimo de droga ou medicamento, referindo-se a qualquer substância com estrutura química definida capaz de produzir efeitos biológicos."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "A via subcutânea é caracterizada por:",
+    "options": [
+      "Absorção muito rápida",
+      "Absorção lenta e contínua",
+      "Não haver absorção",
+      "Absorção apenas de líquidos"
+    ],
+    "correct_answer": "Absorção lenta e contínua",
+    "justification": "A via subcutânea proporciona absorção lenta e contínua devido à menor vascularização do tecido subcutâneo, sendo útil para medicamentos de ação prolongada."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 2% contém:",
+    "options": [
+      "2 mg/mL",
+      "20 mg/mL",
+      "200 mg/mL",
+      "0.2 mg/mL"
+    ],
+    "correct_answer": "20 mg/mL",
+    "justification": "Uma solução a 2% significa 2g de soluto em 100mL de solução. Convertendo: 2g = 2000mg em 100mL, resultando em 20mg/mL."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores α1-adrenérgicos estão localizados principalmente em:",
+    "options": [
+      "Coração",
+      "Músculo liso vascular",
+      "Brônquios",
+      "Rins"
+    ],
+    "correct_answer": "Músculo liso vascular",
+    "justification": "Os receptores α1-adrenérgicos estão localizados principalmente no músculo liso vascular, mediando vasoconstrição quando ativados pela norepinefrina."
+  },
+  {
+    "topic": "Farmacodinâmica",
+    "question": "A Lidocaína atua principalmente em:",
+    "options": [
+      "Receptores",
+      "Enzimas",
+      "Canais iônicos",
+      "Transportadores"
+    ],
+    "correct_answer": "Canais iônicos",
+    "justification": "A Lidocaína é um anestésico local que atua bloqueando canais de sódio voltagem-dependentes, impedindo a propagação do impulso nervoso."
+  },
+  {
+    "topic": "Autacoides",
+    "question": "Os receptores H2 da histamina estão relacionados a:",
+    "options": [
+      "Reações alérgicas",
+      "Secreção gástrica",
+      "Contração muscular",
+      "Regulação da temperatura"
+    ],
+    "correct_answer": "Secreção gástrica",
+    "justification": "Os receptores H2 da histamina estão localizados nas células parietais do estômago e mediam a secreção de ácido gástrico."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "A via intramuscular é caracterizada por:",
+    "options": [
+      "Absorção muito lenta",
+      "Absorção relativamente rápida",
+      "Não haver absorção",
+      "Absorção imediata"
+    ],
+    "correct_answer": "Absorção relativamente rápida",
+    "justification": "A via intramuscular oferece absorção relativamente rápida devido à boa vascularização do tecido muscular, sendo intermediária entre as vias subcutânea e intravenosa."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "O sistema parassimpático tem razão pré/pós-ganglionar de:",
+    "options": [
+      "1:1",
+      "1:5",
+      "1:20",
+      "1:50"
+    ],
+    "correct_answer": "1:1",
+    "justification": "No sistema parassimpático, a razão pré/pós-ganglionar é aproximadamente 1:1, permitindo respostas mais localizadas e específicas."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Quantos microgramas (µg) equivalem a 1 miligrama (mg)?",
+    "options": [
+      "10 µg",
+      "100 µg",
+      "1000 µg",
+      "10000 µg"
+    ],
+    "correct_answer": "1000 µg",
+    "justification": "Na conversão de unidades de massa, 1 miligrama equivale a 1000 microgramas, seguindo o sistema métrico decimal."
+  },
+  {
+    "topic": "Anti-inflamatórios",
+    "question": "O Ibuprofeno é classificado como:",
+    "options": [
+      "Corticosteroide",
+      "AINE",
+      "Autacoide",
+      "Anestésico"
+    ],
+    "correct_answer": "AINE",
+    "justification": "O Ibuprofeno é um Anti-inflamatório Não Esteroidal (AINE) que atua inibindo a ciclo-oxigenase e reduzindo a síntese de prostaglandinas."
+  },
+  {
+    "topic": "Posologia",
+    "question": "A abreviação 't.i.d.' significa:",
+    "options": [
+      "Uma vez ao dia",
+      "Duas vezes ao dia",
+      "Três vezes ao dia",
+      "Quatro vezes ao dia"
+    ],
+    "correct_answer": "Três vezes ao dia",
+    "justification": "A abreviação latina 't.i.d.' (ter in die) significa 'três vezes ao dia', indicando administração a cada 8 horas."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Farmacocinética",
+    "question": "Qual processo farmacocinético envolve a transformação química do fármaco?",
+    "options": [
+      "Absorção",
+      "Distribuição",
+      "Biotransformação",
+      "Excreção"
+    ],
+    "correct_answer": "Biotransformação",
+    "justification": "A biotransformação (ou metabolismo) é o processo farmacocinético que envolve a transformação química do fármaco, geralmente no fígado, para facilitar sua eliminação."
+  },
+  {
+    "topic": "Sistema Nervoso Autônomo",
+    "question": "Os receptores nicotínicos são encontrados em:",
+    "options": [
+      "Apenas músculos esqueléticos",
+      "Apenas gânglios autonômicos",
+      "Gânglios autonômicos e músculos esqueléticos",
+      "Apenas órgãos viscerais"
+    ],
+    "correct_answer": "Gânglios autonômicos e músculos esqueléticos",
+    "justification": "Os receptores nicotínicos são encontrados tanto nos gânglios autonômicos (simpáticos e parassimpáticos) quanto na junção neuromuscular dos músculos esqueléticos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Uma solução a 10% contém:",
+    "options": [
+      "10 mg/mL",
+      "100 mg/mL",
+      "1000 mg/mL",
+      "1 mg/mL"
+    ],
+    "correct_answer": "100 mg/mL",
+    "justification": "Uma solução a 10% significa 10g de soluto em 100mL de solução. Convertendo: 10g = 10000mg em 100mL, resultando em 100mg/mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um gato de 4 kg deve receber amoxicilina na dose de 15 mg/kg, a cada 12 horas. O frasco contém 250 mg/5 mL. Quantos mL devem ser administrados por dose?",
+    "options": [
+      "0.90 mL",
+      "1.30 mL",
+      "1.20 mL",
+      "1.70 mL"
+    ],
+    "correct_answer": "1.20 mL",
+    "justification": "A dose total necessária é de 4 kg * 15 mg/kg = 60 mg. A concentração do medicamento é 250 mg / 5 mL = 50 mg/mL. Portanto, o volume a ser administrado é 60 mg / 50 mg/mL = 1.20 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cavalo de 500 kg precisa de fenilbutazona na dose de 4,4 mg/kg IV, uma vez ao dia. O frasco contém 200 mg/mL. Quantos mL devem ser administrados?",
+    "options": [
+      "6.00 mL",
+      "11.00 mL",
+      "13.00 mL",
+      "1.00 mL"
+    ],
+    "correct_answer": "11.00 mL",
+    "justification": "A dose total necessária é de 500 kg * 4,4 mg/kg = 2200 mg. A concentração do medicamento é 200 mg/mL. Portanto, o volume a ser administrado é 2200 mg / 200 mg/mL = 11.00 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 25 kg deve receber enrofloxacina na dose de 5 mg/kg por via oral. O comprimido disponível é de 50 mg. Quantos comprimidos devem ser administrados por dose?",
+    "options": [
+      "2.0 comprimido(s)",
+      "2.5 comprimido(s)",
+      "3.0 comprimido(s)",
+      "3.5 comprimido(s)"
+    ],
+    "correct_answer": "2.5 comprimido(s)",
+    "justification": "A dose total necessária é de 25 kg * 5 mg/kg = 125 mg. Cada comprimido tem 50 mg. Portanto, o número de comprimidos é 125 mg / 50 mg/comprimido = 2.5 comprimido(s)."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um gato de 3 kg deve receber meloxicam na dose de 0,2 mg/kg SC. O frasco contém 10 mg/mL. Quantos mL serão aplicados?",
+    "options": [
+      "0.04 mL",
+      "0.07 mL",
+      "0.06 mL",
+      "0.11 mL"
+    ],
+    "correct_answer": "0.06 mL",
+    "justification": "A dose total necessária é de 3 kg * 0,2 mg/kg = 0,6 mg. A concentração do medicamento é 10 mg/mL. Portanto, o volume a ser administrado é 0,6 mg / 10 mg/mL = 0.06 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 30 kg deve receber tramadol na dose de 2 mg/kg VO. O frasco contém solução de 5 mg/mL. Quantos mL devem ser administrados?",
+    "options": [
+      "11.0 mL",
+      "12.0 mL",
+      "14.0 mL",
+      "11.5 mL"
+    ],
+    "correct_answer": "12.0 mL",
+    "justification": "A dose total necessária é de 30 kg * 2 mg/kg = 60 mg. A concentração do medicamento é 5 mg/mL. Portanto, o volume a ser administrado é 60 mg / 5 mg/mL = 12.0 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 15 kg precisa de furosemida na dose de 2 mg/kg IM. O medicamento disponível é de 50 mg/mL. Qual o volume (mL) a ser administrado?",
+    "options": [
+      "0.50 mL",
+      "0.60 mL",
+      "0.80 mL",
+      "0.55 mL"
+    ],
+    "correct_answer": "0.60 mL",
+    "justification": "A dose total necessária é de 15 kg * 2 mg/kg = 30 mg. A concentração do medicamento é 50 mg/mL. Portanto, o volume a ser administrado é 30 mg / 50 mg/mL = 0.60 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 8 kg precisa de insulina regular na dose de 0,25 UI/kg SC. O frasco contém 100 UI/mL. Qual o volume em mL por dose?",
+    "options": [
+      "0.015 mL",
+      "0.020 mL",
+      "0.022 mL",
+      "0.030 mL"
+    ],
+    "correct_answer": "0.020 mL",
+    "justification": "A dose total necessária é de 8 kg * 0,25 UI/kg = 2 UI. A concentração da insulina é 100 UI/mL. Portanto, o volume a ser administrado é 2 UI / 100 UI/mL = 0.020 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 15 kg precisa de fenobarbital na dose de 3 mg/kg a cada 12 horas. O comprimido disponível é de 100 mg. Quantos comprimidos devem ser administrados por dose?",
+    "options": [
+      "0.3 comprimido(s)",
+      "0.5 comprimido(s)",
+      "0.7 comprimido(s)",
+      "0.9 comprimido(s)"
+    ],
+    "correct_answer": "0.5 comprimido(s)",
+    "justification": "A dose total necessária é de 15 kg * 3 mg/kg = 45 mg. Cada comprimido tem 100 mg. Portanto, o número de comprimidos é 45 mg / 100 mg/comprimido = 0.5 comprimido(s)."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um bezerro de 50 kg vai receber ivermectina 0,5 g por via intramuscular. O frasco contém 10 mg/mL. Qual o volume a ser administrado?",
+    "options": [
+      "1.5 mL",
+      "2.5 mL",
+      "4.5 mL",
+      "2.0 mL"
+    ],
+    "correct_answer": "2.5 mL",
+    "justification": "A dose total necessária é de 50 kg * 0,5 g/kg = 25 g. Convertendo para mg: 25 g = 25000 mg. A concentração do medicamento é 10 mg/mL. Portanto, o volume a ser administrado é 25000 mg / 10 mg/mL = 2.5 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cavalo de 400 kg precisa de acepromazina na dose de 2 mg/kg IV. O frasco contém 100 mg/mL. Qual o volume a ser administrado?",
+    "options": [
+      "7.0 mL",
+      "8.0 mL",
+      "8.5 mL",
+      "7.8 mL"
+    ],
+    "correct_answer": "8.0 mL",
+    "justification": "A dose total necessária é de 400 kg * 2 mg/kg = 800 mg. A concentração do medicamento é 100 mg/mL. Portanto, o volume a ser administrado é 800 mg / 100 mg/mL = 8.0 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Qual o volume de meloxicam 0,2 % será necessário para a terapia de um cão de 10 kg, na dose de 0,2 mg/kg?",
+    "options": [
+      "0.95 mL",
+      "1.00 mL",
+      "1.01 mL",
+      "1.03 mL"
+    ],
+    "correct_answer": "1.00 mL",
+    "justification": "Uma solução de meloxicam 0,2% significa 2 mg/mL. A dose total necessária é de 10 kg * 0,2 mg/kg = 2 mg. Portanto, o volume a ser administrado é 2 mg / 2 mg/mL = 1.00 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Qual o volume de enrofloxacina (concentração original de 50 mg/mL) a ser administrado para um cão de 5 kg, utilizando a dose de 12,5 mg/kg e uma diluição de 50%?",
+    "options": [
+      "2.00 mL",
+      "2.50 mL",
+      "2.70 mL",
+      "3.00 mL"
+    ],
+    "correct_answer": "2.50 mL",
+    "justification": "A concentração original é 50 mg/mL. Com diluição de 50%, a concentração efetiva é 25 mg/mL. A dose total necessária é de 5 kg * 12,5 mg/kg = 62,5 mg. Portanto, o volume a ser administrado é 62,5 mg / 25 mg/mL = 2.50 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Quantos comprimidos de amoxicilina com clavulanato (50mg) serão necessários para o tratamento de um animal de 10 kg na dose de 12,5 mg/kg, BID, por 7 dias?",
+    "options": [
+      "33.0 comprimidos",
+      "35.0 comprimidos",
+      "36.0 comprimidos",
+      "38.0 comprimidos"
+    ],
+    "correct_answer": "35.0 comprimidos",
+    "justification": "A dose por administração é 10 kg * 12,5 mg/kg = 125 mg. Como é BID (duas vezes ao dia), a dose diária é 250 mg. O tratamento dura 7 dias, então a dose total é 250 mg/dia * 7 dias = 1750 mg. Cada comprimido tem 50 mg, então o número de comprimidos é 1750 mg / 50 mg/comprimido = 35.0 comprimidos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Calcule o volume necessário de fenobarbital (100 mg/mL) na dose de 5 mg/kg para um cão de 4 kg.",
+    "options": [
+      "0.15 mL",
+      "0.20 mL",
+      "0.22 mL",
+      "0.25 mL"
+    ],
+    "correct_answer": "0.20 mL",
+    "justification": "A dose total necessária é de 4 kg * 5 mg/kg = 20 mg. A concentração do medicamento é 100 mg/mL. Portanto, o volume a ser administrado é 20 mg / 100 mg/mL = 0.20 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Para o tratamento de papilomatose de uma vaca de 500 kg, o veterinário decide administrar ivermectina na dose de 20 mg/kg. Sabendo que a concentração do fármaco é 20 mg/mL, calcule o volume a ser administrado.",
+    "options": [
+      "450.0 mL",
+      "500.0 mL",
+      "520.0 mL",
+      "550.0 mL"
+    ],
+    "correct_answer": "500.0 mL",
+    "justification": "A dose total necessária é de 500 kg * 20 mg/kg = 10000 mg. A concentração do medicamento é 20 mg/mL. Portanto, o volume a ser administrado é 10000 mg / 20 mg/mL = 500.0 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Dois bovinos precisam receber meloxicam 2% na dose de 2,5 mL/100 kg de peso. O primeiro animal pesa 600 kg e o segundo 400 kg. Quantos mL de meloxicam devem ser administrados para cada bovino, respectivamente?",
+    "options": [
+      "13.0 mL e 9.0 mL",
+      "15.0 mL e 10.0 mL",
+      "16.0 mL e 11.0 mL",
+      "17.0 mL e 12.0 mL"
+    ],
+    "correct_answer": "15.0 mL e 10.0 mL",
+    "justification": "Para o primeiro bovino (600 kg), o volume é (600 kg / 100 kg) * 2,5 mL = 15.0 mL. Para o segundo bovino (400 kg), o volume é (400 kg / 100 kg) * 2,5 mL = 10.0 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 4 kg receberá dexmedetomidina 3 μg/kg e buprenorfina 0,01 mg/kg. Sabendo que a concentração é respectivamente 0,5 mg/mL e 0,3 mg/mL. Calcule o volume final de medicamento a ser administrado?",
+    "options": [
+      "0.1473 mL",
+      "0.1573 mL",
+      "0.1623 mL",
+      "0.1673 mL"
+    ],
+    "correct_answer": "0.1573 mL",
+    "justification": "Dexmedetomidina: (4 kg * 0.003 mg/kg) / 0.5 mg/mL = 0.0240 mL. Buprenorfina: (4 kg * 0.01 mg/kg) / 0.3 mg/mL = 0.1333 mL. Volume total: 0.0240 + 0.1333 = 0.1573 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um felino de 4 kg receberá amoxicilina + clavulanato na dose de 12,5 mg/kg. Os comprimidos disponíveis são de 50 mg. A administração será BID (a cada 12 horas) por 7 dias. Quantos comprimidos no total para o tratamento?",
+    "options": [
+      "13.0 comprimidos",
+      "14.0 comprimidos",
+      "14.5 comprimidos",
+      "15.0 comprimidos"
+    ],
+    "correct_answer": "14.0 comprimidos",
+    "justification": "Dose por administração: 4 kg * 12,5 mg/kg = 50 mg. Dose diária (BID): 100 mg. Tratamento de 7 dias: 700 mg. Comprimidos de 50 mg: 700 mg / 50 mg/comprimido = 14.0 comprimidos."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 12 kg deve receber clindamicina 10 mg/kg via oral, suspensão 50 mg/mL. Calcule o volume final a ser administrado?",
+    "options": [
+      "2.20 mL",
+      "2.40 mL",
+      "2.50 mL",
+      "2.70 mL"
+    ],
+    "correct_answer": "2.40 mL",
+    "justification": "Dose total: 12 kg * 10 mg/kg = 120 mg. Concentração: 50 mg/mL. Volume: 120 mg / 50 mg/mL = 2.40 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um gato de 4,5 kg receberá maropitante 10 mg/mL na dose de 1 mg/kg SC. Calcule o volume final a ser administrado?",
+    "options": [
+      "0.40 mL",
+      "0.45 mL",
+      "0.47 mL",
+      "0.50 mL"
+    ],
+    "correct_answer": "0.45 mL",
+    "justification": "Dose total: 4,5 kg * 1 mg/kg = 4,5 mg. Concentração: 10 mg/mL. Volume: 4,5 mg / 10 mg/mL = 0.45 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um suíno de 95 kg receberá cetoprofeno 10% na dose de 3 mg/kg IM. Calcule o volume final a ser administrado?",
+    "options": [
+      "2.65 mL",
+      "2.85 mL",
+      "2.95 mL",
+      "3.15 mL"
+    ],
+    "correct_answer": "2.85 mL",
+    "justification": "Cetoprofeno 10% = 100 mg/mL. Dose total: 95 kg * 3 mg/kg = 285 mg. Volume: 285 mg / 100 mg/mL = 2.85 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Bezerro de 120 kg receberá ivermectina 1% (10 mg/mL) na dose de 0,2 mg/kg SC. Calcule o volume final a ser administrado?",
+    "options": [
+      "2.20 mL",
+      "2.40 mL",
+      "2.50 mL",
+      "2.70 mL"
+    ],
+    "correct_answer": "2.40 mL",
+    "justification": "Ivermectina 1% = 10 mg/mL. Dose total: 120 kg * 0,2 mg/kg = 24 mg. Volume: 24 mg / 10 mg/mL = 2.40 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cão de 10 kg receberá propofol 0,5% na dose de 2 mg/kg. Calcule o volume final a ser administrado?",
+    "options": [
+      "3.5 mL",
+      "4.0 mL",
+      "4.2 mL",
+      "4.5 mL"
+    ],
+    "correct_answer": "4.0 mL",
+    "justification": "Propofol 0,5% = 5 mg/mL. Dose total: 10 kg * 2 mg/kg = 20 mg. Volume: 20 mg / 5 mg/mL = 4.0 mL."
+  },
+  {
+    "topic": "Dose e Dosagem",
+    "question": "Um cavalo de 500 kg deve receber flunixin meglumine 1,1 mg/kg IV. Sabendo que o frasco tem 50 mg/mL. Calcule o volume a ser administrado?",
+    "options": [
+      "10.0 mL",
+      "11.0 mL",
+      "11.5 mL",
+      "12.0 mL"
+    ],
+    "correct_answer": "11.0 mL",
+    "justification": "Dose total: 500 kg * 1,1 mg/kg = 550 mg. Concentração: 50 mg/mL. Volume: 550 mg / 50 mg/mL = 11.0 mL."
+  }
+]
